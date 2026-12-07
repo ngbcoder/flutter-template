@@ -26,12 +26,14 @@ widget test, opinionated lints, and CI.
 
 ### Tokens
 
+Tokens are written as a double-braced name (for example, the first name below).
+
 | Token | Meaning | Default |
 |-|-|-|
-| `{{PROJECT_NAME}}` | Dart package name / project slug | `NAME` argument |
-| `{{PACKAGE_NAME}}` | Android/iOS/macOS bundle identifier | derived from `--module` |
-| `{{PACKAGE_PATH}}` | package as directory path | `{{PACKAGE_NAME}}` with dots replaced |
-| `{{APP_NAME}}` | window / launcher title | title-cased slug |
+| `PROJECT_NAME` | Dart package name / project slug | `NAME` argument |
+| `PACKAGE_NAME` | Android/iOS/macOS bundle identifier | derived from `--module` |
+| `PACKAGE_PATH` | package as directory path | `{{PACKAGE_NAME}}` with dots replaced |
+| `APP_NAME` | window / launcher title | title-cased slug |
 | `{{COPYRIGHT_HOLDER}}`, `{{YEAR}}` | license and generated file metadata | GitHub user, current year |
 
 ## Layout
